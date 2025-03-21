@@ -1,0 +1,1 @@
+SRT_repo is built when first learning how to perform the neutron transport calculating during an SRT in Tsinghua University. This repo is primitive but easy-taking for the new comer when you want to buld your COM program hand-by-hand. 
